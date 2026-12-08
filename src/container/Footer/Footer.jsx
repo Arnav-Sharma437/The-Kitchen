@@ -63,18 +63,8 @@ const Footer = () => (
     </div>
 
     <div className="footer__copyright">
-      <p className="p__opensans">2025 The Kitchen Chiswick. All Rights reserved.</p>
-      <p className="p__opensans">
-        Designed and Developed by{" "}
-        <a
-          href="https://www.digitalgb.co.uk/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="digitalgb-link"
-        >
-          DigitalGB
-        </a>
-      </p>
+      <p className="p__opensans">2026 The Kitchen Chiswick. All Rights reserved.</p>
+      <p className="p__opensans">Designed by We Do Effects</p>
     </div>
   </div>
 );
